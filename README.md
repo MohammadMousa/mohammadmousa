@@ -1,46 +1,51 @@
 # Hi there 👋
 
-I'm Mohammad, a Backend & Systems Engineer with 12+ years of experience building, maintaining, and optimizing production systems.
+I'm Mohammad, a **Backend & Systems Engineer** with 12+ years of experience designing, building, maintaining, and optimizing business-critical software systems.
 
-My experience spans backend development, cloud infrastructure, database performance, and business application architecture. I enjoy turning complex operational requirements into practical, reliable systems.
+My work spans backend engineering, system architecture, cloud infrastructure, database performance, and business application development.
+
+I enjoy turning complex operational requirements into practical, reliable, and maintainable software.
+
 
 ### 💼 Core Expertise
-- **Backend Development:** Java, REST APIs, Backend Architecture
-- **Cloud Infrastructure:** AWS, Docker, Linux Administration
-- **Databases:** MySQL, SQL Optimization, Database Performance
-- **System Engineering:** System Integration, Business Logic, Production Operations
-- **Cloud Economics:** AWS Cost Optimization & FinOps
+- **Backend Engineering:** Java, Spring Boot, REST APIs, Backend Architecture
+- **Cloud Infrastructure:** AWS, Docker, Linux Administration, Deployment
+- **Databases:** MySQL, Database Design, SQL Optimization, Performance Tuning
+- **System Integration:** Payment Gateways, Third-party APIs, Webhooks, Data Synchronization
+- **Business Systems:** ERP, Inventory, POS, Operational Workflows
+- **Cloud Economics:** AWS Cost Optimization, Infrastructure Efficiency, FinOps
+  
 
-### 🚀 Recent Projects
+### 🚀 Selected Projects
 
 **Waha — Retail Operations Platform**
-- Backend services and application architecture.
-- Flutter applications for inventory and branch operations.
-- Self-service kiosk and checkout workflows.
-- Multiple payment channels through Fatorah, Stripe [App-based payment links and QR-based kiosk payments], and terminal payment devices.
-- Promotions and pricing engine.
-- Odoo integration and order synchronization.
-- Docker-based deployment and infrastructure.
+- Backend architecture and business application development.
+- Offline-first architecture, local data management, and synchronization.
+- Inventory management and branch operations.
+- Self-service kiosks and checkout workflows.
+- Payment integrations: MyFatoorah, Stripe, and payment terminals.
+- Promotions, pricing engine, and Odoo integration.
+- Docker-based deployment and AWS infrastructure.
+🎬 [Watch Waha Demo](https://www.youtube.com/watch?v=O9LfnUq4qtM)
 
 **Sare3 — Distribution Management System**
-- Inventory custody and stock movements.
-- Deliveries, sales, returns, and collections.
+- Inventory custody and stock movement management.
+- Sales, deliveries, returns, and collections.
 - Employee settlements and financial reconciliation.
 - Operational reporting and transaction auditing.
-- Lightweight business automation using Google Apps Script.
+- Business process automation using Google Apps Script.
+🎬 [Watch Sare3 Demo](https://youtu.be/fiV6HnE6emA)
 
-### 🔭 Current Focus
-- Designing and building production business systems.
-- AWS infrastructure optimization and cost reduction.
-- Backend architecture and database performance.
-- System integration and operational reliability.
-- AI-assisted software development and engineering workflows.
 
-### 🌱 Currently Exploring
-- Infrastructure as Code (Terraform).
-- CI/CD pipelines and deployment automation.
+**Independent Product Engineering**
+Building and experimenting with business software products, including:
+- Multi-tenant SaaS platforms.
+- Retail ERP and POS systems.
+- Hotel and property management solutions.
+- Marketplace and business integration platforms.
+🎬 [Explore More Projects Demonstrations](https://www.youtube.com/playlist?list=PLQTaJth5ITKs)
 
 ### 📫 Let's Connect
-Interested in backend engineering, cloud infrastructure, system architecture, or solving challenging production problems?
-
-Feel free to connect!
+Interested in backend engineering, system architecture, cloud infrastructure, or building reliable business software?
+- **LinkedIn:** [Mohammad Mousa](https://linkedin.com/in/mohammadmousa/)
+- **YouTube:** [Project Demonstrations](https://www.youtube.com/playlist?list=PLQTaJth5ITKs)
