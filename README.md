@@ -26,6 +26,7 @@ I enjoy turning complex operational requirements into practical, reliable, and m
 - Payment integrations: MyFatoorah, Stripe, and payment terminals.
 - Promotions, pricing engine, and Odoo integration.
 - Docker-based deployment and AWS infrastructure.
+  
 🎬 [Watch Waha Demo](https://www.youtube.com/watch?v=O9LfnUq4qtM)
 
 **Sare3 — Distribution Management System**
@@ -34,6 +35,7 @@ I enjoy turning complex operational requirements into practical, reliable, and m
 - Employee settlements and financial reconciliation.
 - Operational reporting and transaction auditing.
 - Business process automation using Google Apps Script.
+  
 🎬 [Watch Sare3 Demo](https://youtu.be/fiV6HnE6emA)
 
 
@@ -43,6 +45,7 @@ Building and experimenting with business software products, including:
 - Retail ERP and POS systems.
 - Hotel and property management solutions.
 - Marketplace and business integration platforms.
+  
 🎬 [Explore More Projects Demonstrations](https://www.youtube.com/playlist?list=PLQTaJth5ITKs)
 
 ### 📫 Let's Connect
