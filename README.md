@@ -29,6 +29,7 @@ I enjoy turning complex operational requirements into practical, reliable, and m
   
 🎬 [Watch Waha Demo](https://www.youtube.com/watch?v=O9LfnUq4qtM)
 
+
 **Sare3 — Distribution Management System**
 - Inventory custody and stock movement management.
 - Sales, deliveries, returns, and collections.
@@ -36,7 +37,7 @@ I enjoy turning complex operational requirements into practical, reliable, and m
 - Operational reporting and transaction auditing.
 - Business process automation using Google Apps Script.
   
-🎬 [Watch Sare3 Demo](https://youtu.be/fiV6HnE6emA)
+🎬 [Watch Sare3 Demo](https://youtu.be/kVB8NSUpP0k)
 
 
 **Independent Product Engineering**
